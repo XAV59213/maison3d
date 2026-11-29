@@ -29,6 +29,6 @@ Les releases et tags déjà publiés ne sont pas modifiés.
    git push origin vX.Y.Z
    ```
 
-6. Le workflow vérifie que la version du manifeste correspond au tag, lance tous les tests (Python, JavaScript, headless), puis crée la release GitHub à partir des notes. S’il n’y a pas de notes pour ce tag, le workflow échoue et aucune release n’est créée.
+6. Le workflow vérifie que la version du manifeste correspond au tag, lance tous les tests (Python, JavaScript, headless), construit `maison3d.zip` (fichiers de `custom_components/maison3d` à la racine de l’archive, sans `__pycache__` ni `.pyc`), puis crée la release GitHub à partir des notes, avec ce zip en pièce jointe. S’il n’y a pas de notes pour ce tag, le workflow échoue et aucune release n’est créée. `hacs.json` n’active pas `zip_release` : HACS continue d’installer depuis le dépôt, ce qui laisse les anciennes versions installables.
 
 Ne jamais merger ni publier sans l’accord explicite de Xavier.
