@@ -4,6 +4,11 @@ Les notes de chaque version officielle. Lorsqu’un tag `vX.Y.Z` est poussé, le
 
 Les notes des versions antérieures à v2.10.1 restent sur la [page Releases](https://github.com/XAV59213/maison3d/releases).
 
+## v2.16.4 — Zip de l’intégration joint aux releases
+
+- Chaque release GitHub joint désormais automatiquement un fichier `maison3d.zip` contenant l’intégration ([PR #44](https://github.com/XAV59213/maison3d/pull/44)).
+- L’installation par HACS est inchangée.
+
 ## v2.16.3 — Badge GitHub Stars
 
 - Un badge GitHub Stars apparaît en haut du README, à côté des autres badges, et mène à la page des stargazers du dépôt.
