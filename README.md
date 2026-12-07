@@ -14,6 +14,8 @@
 [![GitHub Stars](https://img.shields.io/github/stars/XAV59213/maison3d?style=social)](https://github.com/XAV59213/maison3d/stargazers)
 [![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=xav59213&emoji=&slug=xav59213&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00)](https://www.buymeacoffee.com/xav59213)
 
+📖 Guide complet en français sur [la page Maison 3D de ma vitrine](https://xav59213.github.io/forumdomotique/sujets/4096-projet-en-cours-maison-3d-votre-maison-qui-vit-au-rythme-de-la-meteo-dans-home-a/messages.html) · [toutes mes intégrations](https://xav59213.github.io/forumdomotique/mes-integrations/)
+
 <img src="custom_components/maison3d/www/maison3d-reference.webp" alt="Vue officielle de la propriété avec rampe, maison, jardin, abri métallique et garage" width="100%" />
 
 *Image officielle de référence, validée par le propriétaire : maison au centre, rampe et voitures à gauche, abri métallique au premier plan, garage et jardin à droite.*
