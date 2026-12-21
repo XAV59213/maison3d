@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.svg" width="540" alt="Logo Maison 3D" />
 
-# 🏡 Maison 3D
+# 🏡 Maison 3D pour Home Assistant
 
 **Votre propriété animée dans Home Assistant · Photographies météo · Saisons · Lune · Vue 3D**
 
